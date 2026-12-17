@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+__pycache__/
+
+.claude/settings.local.json
+.claude/*.local.json
+
+.working/
+lint-overrides.md
+stories/.target/
+
+stories/your-stories/*
+!stories/your-stories/write-your-trade-stories-here
